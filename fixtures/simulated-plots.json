@@ -1,0 +1,769 @@
+{
+  "note": "SIMULATED sample data for the local mock server. Plot IDs, coordinates, batches, references and DDS numbers are made up and do not describe real land plots or shipments.",
+  "plots": [
+    {
+      "supplierPlotId": "SIM-BR-COFFEE-01",
+      "countryCode": "BR",
+      "eudrCommodityCode": "coffee",
+      "geoJson": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    -45.124195641,
+                    -15.78972332
+                  ],
+                  [
+                    -45.122717937,
+                    -15.78972332
+                  ],
+                  [
+                    -45.122717937,
+                    -15.78830137
+                  ],
+                  [
+                    -45.124195641,
+                    -15.78830137
+                  ],
+                  [
+                    -45.124195641,
+                    -15.78972332
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "supplierPlotId": "SIM-CI-COCOA-01",
+      "countryCode": "CI",
+      "eudrCommodityCode": "cocoa",
+      "geoJson": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                -5.551234,
+                6.851234
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "supplierPlotId": "SIM-CM-WOOD-01",
+      "countryCode": "CM",
+      "eudrCommodityCode": "wood",
+      "geoJson": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    13.444825,
+                    3.444928
+                  ],
+                  [
+                    13.555175,
+                    3.444928
+                  ],
+                  [
+                    13.555175,
+                    3.555072
+                  ],
+                  [
+                    13.444825,
+                    3.555072
+                  ],
+                  [
+                    13.444825,
+                    3.444928
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "scientificProductNames": [
+        "Triplochiton scleroxylon~Ayous"
+      ]
+    },
+    {
+      "supplierPlotId": "SIM-BR-COFFEE-02",
+      "countryCode": "BR",
+      "eudrCommodityCode": "coffee",
+      "geoJson": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    -45.200033,
+                    -15.800032
+                  ],
+                  [
+                    -45.199967,
+                    -15.800032
+                  ],
+                  [
+                    -45.199967,
+                    -15.799968
+                  ],
+                  [
+                    -45.200033,
+                    -15.799968
+                  ],
+                  [
+                    -45.200033,
+                    -15.800032
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "supplierPlotId": "SIM-ID-PALM-01",
+      "countryCode": "ID",
+      "eudrCommodityCode": "palmoil",
+      "geoJson": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    101.444926,
+                    0.444928
+                  ],
+                  [
+                    101.555074,
+                    0.444928
+                  ],
+                  [
+                    101.555074,
+                    0.555072
+                  ],
+                  [
+                    101.444926,
+                    0.555072
+                  ],
+                  [
+                    101.444926,
+                    0.444928
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "supplierPlotId": "SIM-VN-RUBBER-01",
+      "countryCode": "VN",
+      "eudrCommodityCode": "rubber",
+      "geoJson": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    106.599205,
+                    11.499221
+                  ],
+                  [
+                    106.600795,
+                    11.499221
+                  ],
+                  [
+                    106.600795,
+                    11.500779
+                  ],
+                  [
+                    106.599205,
+                    11.500779
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "supplierPlotId": "SIM-BR-SOYA-01",
+      "countryCode": "BR",
+      "eudrCommodityCode": "soya",
+      "geoJson": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "LineString",
+              "coordinates": [
+                [
+                  -55.1,
+                  -12.5
+                ],
+                [
+                  -55.09,
+                  -12.5
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "supplierPlotId": "SIM-BR-WOOD-01",
+      "countryCode": "BR",
+      "eudrCommodityCode": "wood",
+      "geoJson": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    -52.30078,
+                    -3.200779
+                  ],
+                  [
+                    -52.29922,
+                    -3.200779
+                  ],
+                  [
+                    -52.29922,
+                    -3.199221
+                  ],
+                  [
+                    -52.30078,
+                    -3.199221
+                  ],
+                  [
+                    -52.30078,
+                    -3.200779
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "supplierPlotId": "SIM-GH-COCOA-01",
+      "countryCode": "GH",
+      "eudrCommodityCode": "cocoa",
+      "geoJson": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    -1.600496,
+                    6.699507
+                  ],
+                  [
+                    -1.599504,
+                    6.699507
+                  ],
+                  [
+                    -1.599504,
+                    6.700493
+                  ],
+                  [
+                    -1.600496,
+                    6.700493
+                  ],
+                  [
+                    -1.600496,
+                    6.699507
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "supplierPlotId": "SIM-GH-COCOA-01",
+      "countryCode": "GH",
+      "eudrCommodityCode": "cocoa",
+      "geoJson": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    -1.610536,
+                    6.709468
+                  ],
+                  [
+                    -1.609464,
+                    6.709468
+                  ],
+                  [
+                    -1.609464,
+                    6.710532
+                  ],
+                  [
+                    -1.610536,
+                    6.710532
+                  ],
+                  [
+                    -1.610536,
+                    6.709468
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "supplierPlotId": "SIM-GH-COCOA-02",
+      "countryCode": "GH",
+      "eudrCommodityCode": "cocoa",
+      "geoJson": {
+        "type": "FeatureCollection",
+        "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    -1.620453,
+                    6.71955
+                  ],
+                  [
+                    -1.619547,
+                    6.71955
+                  ],
+                  [
+                    -1.619547,
+                    6.72045
+                  ],
+                  [
+                    -1.620453,
+                    6.72045
+                  ],
+                  [
+                    -1.620453,
+                    6.71955
+                  ]
+                ]
+              ]
+            }
+          },
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Polygon",
+              "coordinates": [
+                [
+                  [
+                    -1.630453,
+                    6.72955
+                  ],
+                  [
+                    -1.629547,
+                    6.72955
+                  ],
+                  [
+                    -1.629547,
+                    6.73045
+                  ],
+                  [
+                    -1.630453,
+                    6.73045
+                  ],
+                  [
+                    -1.630453,
+                    6.72955
+                  ]
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "batches": [
+    {
+      "supplierBatchId": "SIM-BATCH-01",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-BR-COFFEE-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-1-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-02",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-CI-COCOA-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-2-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-03",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-CM-WOOD-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-3-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-04",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-BR-COFFEE-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-4-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-05",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-CI-COCOA-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-5-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-06",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-CM-WOOD-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-6-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-07",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-BR-COFFEE-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-7-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-08",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-CI-COCOA-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-8-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-09",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-CM-WOOD-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-9-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-10",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-BR-COFFEE-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-10-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-11",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-CI-COCOA-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-11-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-12",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-ID-PALM-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-12-1"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-13",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "plotAssignment": [
+        {
+          "supplierPlotId": "SIM-BR-COFFEE-01",
+          "harvestTimeframes": [
+            {
+              "startDate": "2026-03-01T00:00:00.000Z",
+              "endDate": "2026-03-15T00:00:00.000Z"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-1"
+        },
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-2"
+        },
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-3"
+        },
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-4"
+        },
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-5"
+        },
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-6"
+        },
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-7"
+        },
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-8"
+        },
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-9"
+        },
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-10"
+        },
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-11"
+        },
+        {
+          "documentType": 99,
+          "documentId": "SIM-DOC-13-12"
+        }
+      ]
+    },
+    {
+      "supplierBatchId": "SIM-BATCH-14",
+      "validTillDate": "2027-12-31T00:00:00.000Z",
+      "ddsList": [
+        {
+          "euDdsId": "26SIMULATED001",
+          "euDdsVerificationCode": "SIMVC01"
+        }
+      ]
+    }
+  ]
+}
